@@ -1,0 +1,62 @@
+Temperature Converter Web App
+
+The Temperature Converter Web App is a simple and interactive application built using HTML, CSS, and JavaScript. It allows users to convert temperatures between Celsius (°C), Fahrenheit (°F), and Kelvin (K) in real time.
+
+#--------------------------------------------------------------------
+
+✨ Features
+
+Real-time temperature conversion
+
+Supports Celsius, Fahrenheit, and Kelvin
+
+Clean and responsive user interface
+
+Beginner-friendly JavaScript logic
+
+#--------------------------------------------------------------------
+
+🛠️ Technologies Used
+
+HTML5 – Structure
+
+CSS3 – Styling and layout
+
+JavaScript (Vanilla) – Conversion logic and DOM manipulation
+
+🚀 How It Works
+
+#--------------------------------------------------------------------
+
+User enters a value in any one temperature unit
+
+JavaScript automatically calculates and updates the other two units
+
+Inputs are cleared automatically when values are removed
+
+#--------------------------------------------------------------------
+
+📂 Project Structure
+├── index.html
+├── index.css
+├── index.js
+
+#--------------------------------------------------------------------
+
+▶️ Usage
+
+Clone or download the repository
+
+Open index.html in any modern browser
+
+Enter a temperature value in any unit to see instant conversion
+
+#--------------------------------------------------------------------
+
+📌 Use Cases
+
+Learning event handling in JavaScript
+
+Practicing mathematical conversions
+
+Beginner-friendly utility project
